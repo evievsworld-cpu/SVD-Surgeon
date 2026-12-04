@@ -1,0 +1,4 @@
+{"method": "original", "ppl": 25.034177780151367, "eval_windows": 2}
+{"method": "svd", "ratio": 0.8, "alpha": 0.3, "scale": 1.0, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": false, "ppl": 702.921630859375, "linear_param_frac": 0.7994, "compress_s": 37.9, "eval_windows": 2, "hbar": "smoke_hbar.pt"}
+{"method": "surgeon", "ratio": 0.8, "alpha": 0.3, "scale": 1.0, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": false, "ppl": 936.135009765625, "linear_param_frac": 0.7994, "compress_s": 48.0, "eval_windows": 2, "hbar": "smoke_hbar.pt"}
+{"method": "surgeon_sel", "ratio": 0.8, "alpha": 0.3, "scale": 1.0, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": false, "ppl": 941.0029296875, "linear_param_frac": 0.7994, "compress_s": 64.4, "eval_windows": 2, "hbar": "smoke_hbar.pt"}

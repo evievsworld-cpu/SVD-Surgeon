@@ -1,0 +1,7 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8099.57it/s]
+Model on device: 0.00 GB
+Fisher batch 0/128
+[Hbar] Saved Hbars to hbar_full_128_seed2.pt
+Fisher: 128 x 512 tokens in 171s (1.34s/batch)

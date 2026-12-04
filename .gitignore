@@ -1,3 +1,7 @@
 script.sh
 logs/*
 *.pt
+.venv/
+.claude/
+__pycache__/
+*.pyc

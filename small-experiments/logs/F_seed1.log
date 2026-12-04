@@ -1,0 +1,1051 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7215.33it/s]
+Compressing 72 linear layers at ratio=0.8 using plain SVD...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Applying plain SVD...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (plain SVD).
+{"method": "svd", "ratio": 0.8, "alpha": 0.3, "scale": 0.25, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 658.316650390625, "linear_param_frac": 0.862, "compress_s": 6.5, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:46:24Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon", "ratio": 0.8, "alpha": 0.3, "scale": 0.25, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 665.2456665039062, "linear_param_frac": 0.862, "compress_s": 6.6, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:46:51Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon", "ratio": 0.8, "alpha": 0.3, "scale": 0.5, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 709.26416015625, "linear_param_frac": 0.862, "compress_s": 6.6, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:47:18Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon", "ratio": 0.8, "alpha": 0.3, "scale": 1.0, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 952.3485107421875, "linear_param_frac": 0.862, "compress_s": 6.7, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:47:46Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon_sel", "ratio": 0.8, "alpha": 0.3, "scale": 0.25, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 536.5506591796875, "linear_param_frac": 0.862, "compress_s": 7.7, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:48:14Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon_sel", "ratio": 0.8, "alpha": 0.3, "scale": 0.5, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 538.624755859375, "linear_param_frac": 0.862, "compress_s": 7.7, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:48:43Z"}
+Compressing 72 linear layers at ratio=0.8 using SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.0.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.0.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.1.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.1.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.1.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.2.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.2.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.2.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.3.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.3.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.3.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.4.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.4.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.4.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.5.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.5.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.5.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.6.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.6.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.6.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.7.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.7.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.7.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.8.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.8.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.8.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.9.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.9.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.9.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.10.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.10.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.10.fc2: shape (768, 3072), rank 491/574/768
+  model.decoder.layers.11.self_attn.k_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.v_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.q_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.self_attn.out_proj: shape (768, 768), rank 307/445/768
+  model.decoder.layers.11.fc1: shape (3072, 768), rank 491/574/768
+  model.decoder.layers.11.fc2: shape (768, 3072), rank 491/574/768
+Collecting spectral Fisher...
+[Hbar] Loading cached Hbars from hbar_full_128_seed1.pt
+Applying SVD-Surgeon...
+  model.decoder.layers.0.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.0.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.0.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.1.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.1.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.1.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.2.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.2.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.2.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.3.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.3.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.3.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.4.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.4.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.4.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.5.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.5.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.5.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.6.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.6.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.6.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.7.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.7.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.7.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.8.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.8.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.8.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.9.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.9.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.9.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.10.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.10.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.10.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+  model.decoder.layers.11.self_attn.k_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.v_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.q_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.self_attn.out_proj: (768, 768) -> (768, 307) + (307, 768)
+  model.decoder.layers.11.fc1: (3072, 768) -> (768, 491) + (491, 3072)
+  model.decoder.layers.11.fc2: (768, 3072) -> (3072, 491) + (491, 768)
+Compression complete (SVD-Surgeon).
+{"method": "surgeon_sel", "ratio": 0.8, "alpha": 0.3, "scale": 1.0, "damping": 1e-05, "hdamping": 1.0, "skip_lm_head": true, "ppl": 688.2033081054688, "linear_param_frac": 0.862, "compress_s": 7.7, "eval_windows": 20, "hbar": "hbar_full_128_seed1.pt", "model": "facebook/opt-125m", "fisher_nsamples": 128, "fisher_seqlen": 512, "fisher_seed": 1, "fisher_s": 169.6, "git_commit": "93cfeed", "torch": "2.15.0+cpu", "transformers": "5.24.0", "timestamp": "2026-11-25T00:49:11Z"}

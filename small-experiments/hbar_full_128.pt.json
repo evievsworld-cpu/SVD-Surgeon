@@ -1,0 +1,7 @@
+{
+ "model": "facebook/opt-125m",
+ "fisher_nsamples": 128,
+ "fisher_seqlen": 512,
+ "fisher_seed": 3,
+ "fisher_s": 656.0
+}
